@@ -1,0 +1,15 @@
+PASS N=1 P=1 cycles=9254 claims=35 completions=35 error_responses=1915
+generic_cells=482
+PASS N=3 P=2 cycles=9306 claims=132 completions=132 error_responses=1810
+generic_cells=661
+PASS N=8 P=3 cycles=9406 claims=248 completions=246 error_responses=1719
+generic_cells=1193
+PASS N=16 P=3 cycles=9566 claims=315 completions=305 error_responses=1662
+generic_cells=1835
+PASS N=32 P=3 cycles=9886 claims=402 completions=378 error_responses=1615
+generic_cells=3320
+PASS N=32 P=8 cycles=9886 claims=405 completions=384 error_responses=1601
+generic_cells=4770
+PASS safety induction N=1 P=3
+PASS safety induction N=3 P=3
+PASS safety induction N=8 P=3

@@ -1,0 +1,22 @@
+name: Simulation, formal and synthesis
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - run: apt-get update && apt-get install -y git make python3 iverilog yosys=0.52-2
+      - uses: actions/checkout@v4
+      - run: make check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: irq-evidence
+          path: |
+            build/*.vcd
+            build/*.log
+            build/*.svg
+            build/*.csv
+            build/results.txt

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="355" viewBox="0 0 940 355">
+<title>Source 1 queues a rising edge while active</title>
+<rect width="940" height="355" rx="12" fill="#11283e"/>
+<text x="20" y="34" font-family="monospace" font-size="19" fill="#83e4cd">SOURCE 1   /   EDGE DURING SERVICE</text>
+<text x="625" y="34" font-family="monospace" font-size="16" fill="#e7f3ff">Before each rising edge</text>
+<rect x="134" y="50" width="51" height="241" fill="#19334c"/>
+<text x="149" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">6</text>
+<rect x="186" y="50" width="51" height="241" fill="#19334c"/>
+<text x="201" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">7</text>
+<rect x="238" y="50" width="51" height="241" fill="#19334c"/>
+<text x="253" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">8</text>
+<rect x="290" y="50" width="51" height="241" fill="#19334c"/>
+<text x="305" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">9</text>
+<rect x="342" y="50" width="51" height="241" fill="#245469"/>
+<text x="357" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">10</text>
+<rect x="394" y="50" width="51" height="241" fill="#245469"/>
+<text x="409" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">11</text>
+<rect x="446" y="50" width="51" height="241" fill="#245469"/>
+<text x="461" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">12</text>
+<rect x="498" y="50" width="51" height="241" fill="#245469"/>
+<text x="513" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">13</text>
+<rect x="550" y="50" width="51" height="241" fill="#245469"/>
+<text x="565" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">14</text>
+<rect x="602" y="50" width="51" height="241" fill="#245469"/>
+<text x="617" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">15</text>
+<rect x="654" y="50" width="51" height="241" fill="#1d4b48"/>
+<text x="669" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">16</text>
+<rect x="706" y="50" width="51" height="241" fill="#1d4b48"/>
+<text x="721" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">17</text>
+<rect x="758" y="50" width="51" height="241" fill="#19334c"/>
+<text x="773" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">18</text>
+<rect x="810" y="50" width="51" height="241" fill="#19334c"/>
+<text x="825" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">19</text>
+<rect x="862" y="50" width="51" height="241" fill="#19334c"/>
+<text x="877" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">20</text>
+<text x="18" y="74" font-family="monospace" font-size="16" fill="#e7f3ff">cycle</text>
+<text x="18" y="108" font-family="monospace" font-size="16" fill="#e7f3ff">source</text>
+<path d="M134 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M186 108 V91 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M238 91 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M290 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M342 108 V91 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M394 91 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M446 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M498 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M550 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M602 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M654 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M706 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M758 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M810 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M862 108 V108 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<text x="18" y="142" font-family="monospace" font-size="16" fill="#e7f3ff">claim</text>
+<path d="M134 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M186 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M238 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M290 142 V125 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M342 125 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M394 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M446 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M498 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M550 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M602 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M654 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M706 142 V125 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M758 125 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M810 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M862 142 V142 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<text x="18" y="176" font-family="monospace" font-size="16" fill="#e7f3ff">complete</text>
+<path d="M134 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M186 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M238 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M290 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M342 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M394 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M446 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M498 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M550 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M602 176 V159 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M654 159 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M706 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M758 176 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M810 176 V159 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M862 159 V176 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<text x="18" y="210" font-family="monospace" font-size="16" fill="#e7f3ff">pending</text>
+<path d="M134 210 V210 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M186 210 V210 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M238 210 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M290 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M342 193 V210 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M394 210 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M446 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M498 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M550 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M602 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M654 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M706 193 V193 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M758 193 V210 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M810 210 V210 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M862 210 V210 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<text x="18" y="244" font-family="monospace" font-size="16" fill="#e7f3ff">active</text>
+<path d="M134 244 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M186 244 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M238 244 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M290 244 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M342 244 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M394 227 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M446 227 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M498 227 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M550 227 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M602 227 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M654 227 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M706 244 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M758 244 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M810 227 V227 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M862 227 V244 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<text x="18" y="278" font-family="monospace" font-size="16" fill="#e7f3ff">irq</text>
+<path d="M134 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M186 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M238 278 V261 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M290 261 V261 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M342 261 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M394 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M446 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M498 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M550 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M602 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M654 278 V261 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M706 261 V261 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M758 261 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M810 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<path d="M862 278 V278 h52" stroke="#8aebd1" fill="none" stroke-width="2.4"/>
+<text x="18" y="318" font-family="monospace" font-size="16" fill="#e7f3ff">10   A second edge arrives while active.       15   Software completes ID 1.</text>
+<text x="18" y="341" font-family="monospace" font-size="16" fill="#e7f3ff">16   The waiting interrupt becomes visible.     17   A second claim succeeds.</text>
+</svg>
